@@ -1,0 +1,607 @@
+
+/*google fonts didnt support these below */
+
+@font-face {
+    font-family: "Model";
+    src: url("fonts/PPModelSans-Medium.otf") format("opentype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Neue Gstaad";
+    src: url("fonts/PPNeueGstaad-Bold.otf") format("opentype");
+    font-weight: 700;
+}
+
+
+
+
+body, header, nav, main, footer, img, h1, h3, ul {
+
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    background-color: #f1f1f1;
+
+}
+
+img {
+    max-width: 100%;
+    display: block;
+
+
+
+}
+
+header {
+    background-color: #171717;
+    color: #ffffff;
+    text-align: center;
+    padding: 5%;
+
+
+}
+
+header h1 {
+    font-family: "Model", sans-serif;
+
+    font-size: 2.5em;
+}
+
+header h3 {
+    font-family: "Neue Gstaad", sans-serif;
+    color: #d62828;
+    font-size: 1em;
+
+
+}
+
+.tab-desk {  /* hides desktop nav class on mobile viewport */
+    display: none;
+}
+
+.tab-desk a {
+    font-family: "Model", sans-serif
+}
+
+.mobile-nav {
+    background-color:#171717
+}
+
+
+
+
+.mobile-nav a {
+    color:#ffffff;
+    text-decoration:none;
+    display: block;
+    padding: 3%;
+    text-align: center;
+    font-family: "Model", sans-serif;
+    font-size: 1.2em;
+}
+
+#nav-links {  /* hides links when  hamburger isnt opened */
+    display: none;
+}
+
+
+
+.nav-icon {
+    text-align: left;
+}
+
+nav {
+    background-color: #171717; 
+}
+
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+
+}
+
+nav li a {
+    color: #ffffff;
+    text-decoration: none;
+
+    display: block;
+}
+
+#bmw {
+    width: 100%
+}
+
+#bmw img {
+
+    width: 100%;
+    display: block;
+
+}
+
+#Intro {
+    text-align: center;
+    padding: 5%;
+
+}
+
+#Intro h2 {
+    font-family: "Model", sans-serif;
+    color: #171717;
+    font-size: 80px;
+}
+
+#Intro p {
+    font-family: "Neue Gstaad", sans-serif;
+    color: #171717;
+}
+
+#services {
+    text-align: center;
+    padding: 5%;
+
+
+}
+
+#services h2 {
+    font-family: "Model", sans-serif;
+}
+
+#services h3 {
+    color: #c82032;
+    font-family: "Model", sans-serif;
+}
+
+#services p {
+    font-family: "Neue Gstaad", sans-serif
+}
+
+.grid {
+    display: grid;
+
+    grid-template-columns: auto;
+    gap: 20px;
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 5%;
+    background-color: #171717;
+    color: #ffffff;
+}
+
+footer a { /* selects all links in footer and makes them white and removes underline */
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer img {
+
+
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+
+
+}
+
+
+
+
+
+
+
+
+#reviews h2 {
+    text-align: center;
+    font-family: "Model", sans-serif;
+    color: #c82032
+}
+
+#reviews h3 {
+    
+    font-family: "Model", sans-serif;
+}
+
+#reviews p {
+    font-family: "Neue Gstaad", sans-serif
+}
+
+
+
+.notice {
+    font-size: 0.8em;
+
+
+
+
+
+}
+
+
+#about {
+    text-align: center;
+    padding: 5%;
+}
+
+#about h2 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+}
+
+#about p {
+    font-family: "Neue Gstaad", sans-serif;
+    color: #171717;
+}
+
+#about img {
+    margin: 0 auto;
+}
+
+
+/* just copy the same features fro above shoudlve used a classinstead */
+
+#ecu {
+    text-align:center;
+    padding: 5%;
+}
+
+#ecu h2 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+}
+
+
+#ecu p {
+    font-family: "Neue Gstaad", sans-serif;
+    color: #171717;
+}
+
+
+
+
+
+
+
+#ecu img {
+    margin: 0 auto;
+
+
+
+}
+
+
+
+#appointment {
+    text-align: center;
+    padding: 5%;
+}
+#appointment h2 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+}
+
+#appointment p {
+    font-family: "Neue Gstaad", sans-serif;
+    color: #171717;
+}
+
+
+
+
+.form-grid {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+fieldset {
+    padding: 3%;
+    margin: 0 auto;
+    border: 1px solid #171717;
+}
+
+
+
+
+
+
+
+legend {
+    font-weight: bold;
+
+
+
+}
+
+
+label {
+    display: block;
+    padding: 2%;
+}
+
+.btn {
+    background-color: #171717;
+    color: #ffffff;
+    border: none;
+    padding: 1%;
+    cursor: pointer;
+}
+
+
+
+
+
+#contactinfo {
+    text-align: center;
+}
+
+#contactinfo h2 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+}
+
+#contactinfo h3 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+
+}
+
+#contactinfo p {
+
+    font-family: "Neue Gstaad", sans-serif;
+    color: #171717;
+}
+
+#contactform { 
+    text-align: center;
+    padding: 5%;
+}
+
+
+#contactform h2 {
+    font-family: "Model", sans-serif;
+    color: #0066B1;
+}
+
+.form-grid {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+#gallery {
+    text-align: center;
+    padding: 5%;
+}
+
+
+#gallery h2 {
+    font-family: "Model", sans-serif;
+    color: #006681
+}
+
+#gallery p {
+
+    font-family: "Neue Gstaad", sans-serif;
+
+
+}
+
+#gallery img {
+
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+
+
+
+}
+
+
+#dyno {
+    text-align: center;
+    padding: 5%
+}
+
+#dyno h2 {
+
+font-family: "Model", sans-serif;
+color:  #006681
+
+
+}
+
+#dyno p {
+    font-family: "Neue Gstaad", sans-serif;
+}
+
+
+#tuning {
+    text-align: center;
+    padding: 5%
+}
+
+#tuning h2 {    
+    font-family: "Model", sans-serif;
+color: #006681
+
+
+
+}
+
+
+#tuning p {
+
+    font-family: "Neue Gstaad", sans-serif
+
+
+}
+
+
+#tuning p a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#dyno p a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+#dynores {
+    text-align: center;
+    padding: 5%;
+
+}
+
+#dynores h2 {
+    font-family: "Model", sans-serif;
+    color: #006681;
+
+
+}
+
+#dynores p {
+    font-family: "Neue Gstaad", sans-serif
+
+}
+
+video {
+
+    width: 100%;
+    height: auto;
+
+
+
+}
+
+#dynores img {
+    width: 100%;
+    height: auto;
+
+
+
+
+
+}
+
+
+#tuningpics {
+
+    text-align: center;
+    padding: 5%;
+}
+
+
+
+
+#tuningpics img {
+
+    width: 100%;
+    height: auto;
+}
+
+
+#project{
+
+    text-align:center
+
+}
+
+#project a {
+    text-decoration: none;
+
+}
+
+
+
+
+/* Media Queries next yessir */
+
+@media screen and (min-width: 620px) {
+
+    .tab-desk {
+        display: block;
+
+    }
+
+
+
+    .mobile-nav {
+
+        display: none;
+    }
+
+    nav li {
+        display: inline-block;
+        font-size: 1.5em;
+    }
+
+
+
+    nav li a {
+        padding: 0.5em;
+    }
+
+    .grid {
+        grid-template-columns: auto auto; /* 2 columns for medium screens */
+    }
+
+}
+
+
+
+@media screen and (min-width: 1000px) {
+
+    nav li {
+        font-size: 2em;
+    }
+
+
+
+
+
+    nav li a {
+        padding: 0.5em 1.5em;
+
+
+
+
+
+    }
+
+
+    nav li a:hover {
+        color: #ffffff;
+        background-color: #1769AA
+    }
+
+
+
+
+    .grid {
+        grid-template-columns: auto auto auto; /* 3 columns for large screens */
+
+
+    }
+
+}
+
+
+
+
+
+
+
+
+
