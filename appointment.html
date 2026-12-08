@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+
+
+
+
+
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request an appointment with Tuning Auto Works for ECU tuning, dyno testing, and vehicle diagnostics.">
+
+    <title>Tuning Auto Works: Book an Appointment</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+<body>
+
+    <header>
+            <h1>Tuning Auto Works</h1>
+
+            <h3>Your Local Auto Tuning Experts</h3>
+
+
+
+    </header>
+
+<nav class="mobile-nav">  <!-- Mobile Navigation -->
+
+    <div id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+<a class="nav-icon" onclick="menu()">
+    <div id="icon">&#9776;</div>
+</a>
+
+
+
+</nav>
+
+
+    <nav class="tab-desk"> <!-- Desktop Navigation -->
+
+        <ul>
+            
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+
+
+    </nav>
+
+
+    <main>
+        <div id="appointment">
+            <h2>Request an Appointment</h2>
+
+            <p>Complete the form below to request an Appointment with Tuning Auto Works. Prices are: (20% OFF FOR HOLIDAYS) $600 for ECU Tuning, $250 dyno testing, and $150 for vehicle diagnostics. </p>
+
+            <form class="form-grid">
+
+                <fieldset>
+                    <legend>Customer Information</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required> <!-- input validation but idk how to implement sql injection protection-->
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Vehicle Information</legend>
+                    <label for="make">Make:</label>
+                    <input type="text" id="make" name="make" required>
+                    <label for="model">Model:</label>
+                    <input type="text" id="model" name="model" required>
+                    <label for="year">Year:</label>
+                    <input type="number" id="year" name="year" required>
+                </fieldset>
+
+                <input type="submit" id="submit" value="Submit Request" class="btn">
+            </form>
+        </div>
+      
+    
+
+
+
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Tuning Auto Works. All rights reserved.</p>
+
+        <p>     
+            <a href="mailto:info@tuningautoworks.com">
+                Contact the Webmaster
+            </a>
+        </p>
+
+        <p>Follow Us</p>
+        <a href="https://instagram.com/" target="_blank">
+            <img src="images/instagram.jpg" alt="Instagram Logo">
+        </a>
+
+        <a href="https://facebook.com/" target="_blank">
+            <img src="images/facebook.jpg" alt="Facebook Logo">
+        </a>
+
+        <a href ="https://x.com/" target="_blank">
+            <img src="images/x.jpg" alt="X Logo">
+        </a>
+
+        <p><a href="project.html">Project Information</a></p>
+
+        <p class="notice"> <!-- reminder for later to make this small text in css-->
+            Notice: This is not a real company. This website was developed for a class project.
+        </p>
+
+
+
+
+    </footer>
+
+
+<script src="scripts/scripts.js"></script>
+</body>
+
+</html>
+

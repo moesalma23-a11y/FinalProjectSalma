@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+
+
+
+
+
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fill out this form to contact Tuning Auto Works for inqurries.">
+
+    <title>Tuning Auto Works: Contact Us</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+<body>
+
+    <header>
+            <h1>Tuning Auto Works</h1>
+
+            <h3>Your Local Auto Tuning Experts</h3>
+
+
+
+    </header>
+
+<nav class="mobile-nav">  <!-- Mobile Navigation -->
+
+    <div id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+<a class="nav-icon" onclick="menu()">
+    <div id="icon">&#9776;</div>
+</a>
+
+
+
+</nav>
+
+
+    <nav class="tab-desk"> <!-- Desktop Navigation -->
+
+        <ul>
+            
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+
+
+    </nav>
+
+
+    <main>
+      
+        <div id="contactinfo">
+            <h2>Contact Us</h2>
+            <p>Have any questions? Get in touch with us.</p>
+            
+            <h3>Our Contact Information:</h3>
+
+            <p>Phone: (917) 555 0157 </p>
+            <p>Email: info@tuningautoworks.com</p>
+            <p>Location: Palos Hills, IL</p>
+        
+
+            <h3>Hours of Operation:</h3>
+            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+            <p>Saturday: 10:00 AM - 4:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+
+        <div id="contactform">
+
+            <h2>Contact Form</h2>
+
+            <form class="formgrid">
+        
+             <fieldset>
+                    <legend>Customer Information</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required> <!-- input validation but idk how to implement sql injection protection-->
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </fieldset>
+                 
+                <fieldset>
+
+                    <legend>Your Question</legend>
+                    <label for="question">Your Message:</label>
+                    <textarea id="question" name="question" rows="5" required></textarea>
+
+                </fieldset>
+
+                <input type="submit" value="Submit" class="btn">
+            </form>
+            
+        </div>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Tuning Auto Works. All rights reserved.</p>
+
+        <p>     
+            <a href="mailto:info@tuningautoworks.com">
+                Contact the Webmaster
+            </a>
+        </p>
+
+        <p>Follow Us</p>
+        <a href="https://instagram.com/" target="_blank">
+            <img src="images/instagram.jpg" alt="Instagram Logo">
+        </a>
+
+        <a href="https://facebook.com/" target="_blank">
+            <img src="images/facebook.jpg" alt="Facebook Logo">
+        </a>
+
+        <a href ="https://x.com/" target="_blank">
+            <img src="images/x.jpg" alt="X Logo">
+        </a>
+
+        <p><a href="project.html">Project Information</a></p>
+
+        <p class="notice"> <!-- reminder for later to make this small text in css-->
+            Notice: This is not a real company. This website was developed for a class project.
+        </p>
+
+
+
+
+    </footer>
+
+
+<script src="scripts/scripts.js"></script>
+</body>
+
+</html>
+
